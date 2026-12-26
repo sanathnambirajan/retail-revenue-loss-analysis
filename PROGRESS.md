@@ -1,0 +1,22 @@
+# Progress
+
+## Day 1 - 26 December 2026
+
+- [x] Define the business problem and questions
+- [x] Download the dataset and set up the project
+- [x] Check missing values, duplicates and cancellations
+- [x] First chart of monthly sales
+
+## Day 2
+
+- [ ] Clean the data
+- [ ] Load it into a SQL database
+- [ ] Answer the business questions with SQL
+- [ ] Make charts
+
+## Day 3
+
+- [ ] Find valuable customers who stopped buying
+- [ ] Build the Power BI dashboard
+- [ ] Write insights and recommendations
+- [ ] Finish the README
