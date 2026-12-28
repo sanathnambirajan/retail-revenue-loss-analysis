@@ -7,12 +7,12 @@
 - [x] Check missing values, duplicates and cancellations
 - [x] First chart of monthly sales
 
-## Day 2
+## Day 2 - 28 December 2026
 
-- [ ] Clean the data
-- [ ] Load it into a SQL database
-- [ ] Answer the business questions with SQL
-- [ ] Make charts
+- [x] Clean the data
+- [x] Load it into a SQL database
+- [x] Answer the business questions with SQL
+- [x] Make charts
 
 ## Day 3
 
