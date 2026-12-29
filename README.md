@@ -2,7 +2,13 @@
 
 This project looks at where a UK online retailer loses revenue through cancelled orders and customers who stop buying.
 
-**Status:** Analysis completed, Power BI dashboard in progress
+**Status:** Completed
+
+## Dashboard
+
+![Dashboard](images/dashboard.png)
+
+The Power BI file is `dashboard/retail_dashboard.pbix`. The two very large orders that look like typing mistakes are not included in it. The country filter changes everything except the customer table.
 
 ## Business problem
 
@@ -99,6 +105,7 @@ python scripts/prepare_dashboard.py
 ```
 
 3. Open the notebooks in the `notebooks` folder. The SQL queries are in the `sql` folder.
+4. Open `dashboard/retail_dashboard.pbix` in Power BI Desktop
 
 ## Progress
 

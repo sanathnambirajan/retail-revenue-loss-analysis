@@ -18,6 +18,6 @@
 
 - [x] Find valuable customers who stopped buying
 - [x] Prepare the data for Power BI
-- [ ] Build the Power BI dashboard
+- [x] Build the Power BI dashboard
 - [x] Write insights and recommendations
-- [ ] Finish the README
+- [x] Finish the README
