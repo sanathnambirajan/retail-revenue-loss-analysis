@@ -14,9 +14,10 @@
 - [x] Answer the business questions with SQL
 - [x] Make charts
 
-## Day 3
+## Day 3 - 29 December 2026
 
-- [ ] Find valuable customers who stopped buying
+- [x] Find valuable customers who stopped buying
+- [x] Prepare the data for Power BI
 - [ ] Build the Power BI dashboard
-- [ ] Write insights and recommendations
+- [x] Write insights and recommendations
 - [ ] Finish the README
